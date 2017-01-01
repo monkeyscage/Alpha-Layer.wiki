@@ -1,6 +1,31 @@
 Alpha Layer Control Panel is a web3.js interface allowing the visitor to manipulate his "Alpha Layer" informations.
 If you build a dapp basing your public informations on the Alpha Layer (a good sharing phylosphy), you don't need to create a proprietary interface, just drive your customer to the control panel with a simple link-button:
 
+You can get a simple LIST of Layers or a complete control panel interface:
+
+LIST ALL LAYERS
+
+http://etherscape.io/alphalayer.html?list=all&all=1
+
+LIST exposed STRING LAYERS
+
+http://etherscape.io/alphalayer.html?list=1&all=1
+
+LIST exposed BOOL LAYERS
+
+http://etherscape.io/alphalayer.html?list=2&all=1
+
+LIST exposed UINT LAYERS
+
+http://etherscape.io/alphalayer.html?list=3&all=1
+
+LIST exposed ADDRESS LAYERS
+
+http://etherscape.io/alphalayer.html?list=4&all=1
+
+
+**CONTROL PANEL**
+
 SHOW ALL AVAILABLE LAYERS
 
 http://etherscape.io/alphalayer.html?all=1
