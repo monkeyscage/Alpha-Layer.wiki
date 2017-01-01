@@ -3,6 +3,10 @@ If you build a dapp basing your public informations on the Alpha Layer (a good s
 
 You can get a simple LIST of Layers or a complete control panel interface:
 
+
+***
+
+
 **LISTING LAYERS LABEL** (find the Layer you need)
 
 LIST ALL LAYERS
