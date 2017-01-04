@@ -10,16 +10,18 @@ When you want to show on the screen informations belonging to a given augmented 
 **3. Now find out the INDEX of the "NAME Layer"** (there are 4 groups [string(1), uint(2), bool(3), address(4)] and NAME is a STRING)
 
 go to: http://etherscape.io/alphalayer.html?list=1&all=1   
+
 _//where list=1 is the STRING group 1 and all=1 lists all layers_
 
 **4. Now call:**
 
-loadAlphaString("#name",1,WALLET-DAPP-ADDRESS);
+`loadAlphaString("#name",1,WALLET-DAPP-ADDRESS);`
 _//where 1 is the INDEX of NAME Layer_
 
 _option 2:_
 
-loadAltAlphaString("#name",1,WALLET-DAPP-ADDRESS,"no name found sorry!");
+`loadAltAlphaString("#name",1,WALLET-DAPP-ADDRESS,"no name found sorry!");`
+
 //if no string found sets the ALTernative string
 
 
