@@ -4,7 +4,7 @@ Alpha Layer is an open contract centralizing and exposing custom public metadata
 
 It is the first step towards a serie of ownerless aid-contracts meant to simplify the interaction between dapps, the accessibility of the ethereum platform data, and the AUGMENTATION of any kind of [real or physical] entity we can refer to via string/uint/address types.
 
-Accordint to Alpha Layer functionality, if you control a wallet/contract you can control its associated informations on the Alpha Layer. The implications are many.
+According to Alpha Layer functionality, if you control a wallet/contract you can control its associated informations on the Alpha Layer. The implications are many.
 
 I previously introduced the concept in this post, but more should be said:
 
