@@ -11,7 +11,7 @@ When you want to show on the screen informations belonging to a given augmented 
 
 go to: http://etherscape.io/alphalayer.html?list=1&all=1   
 
-_//where list=1 is the STRING group 1 and all=1 lists all layers_
+_//where: list=1 is the STRING group 1, and all=1 lists all layers_
 
 **4. Now call:**
 
