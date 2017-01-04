@@ -12,5 +12,5 @@ https://www.reddit.com/r/ethereum/comments/5kq4uw/the_war_of_dapps_has_begun/
 
 The wiki is under construction.
 
-Tested only on Ropsten via Metamask (ATTENTION THERE IS A BUG WHEN LOADING, so in case load again!)
+Tested only on Ropsten via Metamask
 
