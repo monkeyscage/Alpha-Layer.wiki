@@ -5,7 +5,7 @@ When you want to show on the screen informations belonging to a given augmented 
 
 **2. create a div like this:**
 
-<div id="name"></div>
+`<div id="name"></div>`
 
 **3. Now find out the INDEX of the "NAME Layer"** (there are 4 groups [string(1), uint(2), bool(3), address(4)] and NAME is a STRING)
 
