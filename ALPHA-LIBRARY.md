@@ -26,11 +26,14 @@ _option 2:_
 //if no string found sets the ALTernative string
 
 
-Alpha Library includes other similar read functions for address, bool, uint
-As well a couple ready functions used to pull urls and apply images and backgrounds
+Alpha Library includes other similar read functions for address, bool, uint.
+
+As well a couple ready functions used to pull urls and apply images and backgrounds.
+
 You can easy write your own.
 
 Write functions aren't strictly needed.
+
 When your customers wants to change his name or image you just push him to Alpha Layer Control Panel:
 
 http://etherscape.io/alphalayer.html?str=1,6
