@@ -17,13 +17,13 @@ _//where list=1 is the STRING group 1 and all=1 lists all layers_
 
 `loadAlphaString("#name",1,WALLET-DAPP-ADDRESS);
 
-_//where 1 is the INDEX of NAME Layer_`
+_//where 1 is the INDEX of NAME Layer_
 
 _option 2:_
 
 `loadAltAlphaString("#name",1,WALLET-DAPP-ADDRESS,"no name found sorry!");
 
-//if no string found sets the ALTernative string`
+//if no string found sets the ALTernative string
 
 
 Alpha Library includes other similar read functions for address, bool, uint
