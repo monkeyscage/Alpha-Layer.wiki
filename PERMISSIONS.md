@@ -31,4 +31,4 @@ Allow to write on layer 1 of all five kinds:
 
 http://alphalayer.xyz/?allow=1&str=1&uint=1&bool=1&addr=1&byte=1&control=0x4ac5ed4b31f4f0e16bd96bf2d9f96200d7c266af&target=0x8DC0A23BFf4668F5679bb298939259D03A25ca79
 
-[str,bool,uint,addr,byte]
+[str,uint,bool,addr,byte]
