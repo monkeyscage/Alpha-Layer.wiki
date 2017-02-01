@@ -9,7 +9,7 @@ When you want to show on the screen informations belonging to a given augmented 
 
 **3. Now find out the INDEX of the "NAME Layer"** (there are 4 groups [string(1), uint(2), bool(3), address(4)] and NAME is a STRING)
 
-go to: http://etherscape.io/alphalayer.html?list=1&all=1   
+go to: http://alphalayer.xyz?list=1&all=1   
 
 _//where: list=1 is the STRING group 1, and all=1 lists all layers_
 
@@ -36,8 +36,8 @@ Write functions aren't strictly needed.
 
 When your customers wants to change his name or image you just push him to Alpha Layer Control Panel:
 
-http://etherscape.io/alphalayer.html?str=1,6
+http://alphalayer.xyz?str=1,6
 
 You can specify a wallet in case you want the owner of a dapp or alternative wallet to modify data associated to that dapp/altwallet
 
-http://etherscape.io/alphalayer.html?str=1,6&w=WALLET-DAPP-ADDRESS
+http://alphalayer.xyz?str=1,6&w=WALLET-DAPP-ADDRESS
