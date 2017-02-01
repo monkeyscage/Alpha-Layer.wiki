@@ -56,7 +56,7 @@ http://alphalayer.html?all=1&str=1,3,5,21&addr=1&bool=1,6&uint=2
 
 SHOW VARIOUS LAYERS FOR A GIVEN ADDRESS
 
-http://alphalayer.xyz?all=1&str=1,3,5,21&addr=1&bool=1,6&uint=2&w=0x4ac5ed4b31f4f0e16bd96bf2d9f96200d7c266af
+http://alphalayer.xyz?all=1&str=1,3,5,21&addr=1&bool=1,6&uint=2&target=0x4ac5ed4b31f4f0e16bd96bf2d9f96200d7c266af
 
 
 
