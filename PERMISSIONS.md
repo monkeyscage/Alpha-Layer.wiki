@@ -19,8 +19,8 @@ where:
 
 Allow a dapp/wallet to write on one or more specific STRING layers:
 
-http://alphalayer.xyz/?allow=1&str=1,3&control=0x4ac5ed4b31f4f0e16bd96bf2d9f96200d7456456&target=0x8DC0A23BFf4668F5679bb298939259D03A25ca79
+http://alphalayer.xyz/?allow=1&str=1,2&control=0x4ac5ed4b31f4f0e16bd96bf2d9f96200d7c266af&target=0x8DC0A23BFf4668F5679bb298939259D03A25ca79
 
 where:
 
-**ALLOW**=1 will allow **CONTROL** to write layers 1 and 3 (**STR**) in behalf of **TARGET**
+**ALLOW**=1 will allow **CONTROL** to write layers 1 and 2 (**STR**) in behalf of **TARGET**
